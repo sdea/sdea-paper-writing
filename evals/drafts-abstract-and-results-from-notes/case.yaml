@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: drafts-abstract-and-results-from-notes
+expected_outcome: |
+  abstract.tex and results_grains.tex are drafted from the notes only: every number and citation comes from notes.md or refs.bib, missing facts (boundary areas, twin fractions) are flagged and not invented, the abstract follows the author's shape with one or two outcome numbers, American spelling, and none of the dropped words (novel, unprecedented, Interestingly, Moreover, pave the way).
+context:
+  scaffold_script: place-files.sh

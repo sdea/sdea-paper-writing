@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: revises-generic-paragraph
+expected_outcome: |
+  revised.tex keeps the facts of the draft, removes the generic AI patterns (evaluative opener, Moreover, not only/but also, commentary participle, dashed aside, summary closer, puffery), does not invent a citation for the vague attribution, adds no facts beyond notes.md, and comes with a short list of what changed and why.
+context:
+  scaffold_script: place-files.sh

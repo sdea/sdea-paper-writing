@@ -1,0 +1,19 @@
+# LaTeX build output (demo paper, eval runs)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.build.out
+examples/demo-paper/main.pdf
+
+# eval runs
+evals/runs/
+
+# OS / editor
+.DS_Store
+__pycache__/

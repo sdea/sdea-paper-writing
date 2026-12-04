@@ -1,0 +1,58 @@
+# paper.mplstyle - matplotlib defaults for journal figures at final print size.
+# Use through fig_utils.use_style(), or plt.style.use("paper.mplstyle").
+
+# Fonts: sans-serif, 8 pt body, embedded as TrueType so text stays editable in Inkscape/Illustrator
+font.family: sans-serif
+font.sans-serif: Arial, Helvetica, Nimbus Sans, Liberation Sans, DejaVu Sans
+font.size: 8
+axes.labelsize: 8
+axes.titlesize: 8
+xtick.labelsize: 7
+ytick.labelsize: 7
+legend.fontsize: 7
+legend.title_fontsize: 7
+mathtext.fontset: dejavusans
+pdf.fonttype: 42
+ps.fonttype: 42
+svg.fonttype: none
+
+# Lines and markers
+lines.linewidth: 1.0
+lines.markersize: 3.5
+axes.linewidth: 0.6
+patch.linewidth: 0.6
+errorbar.capsize: 2
+
+# Axes
+axes.spines.top: False
+axes.spines.right: False
+axes.labelpad: 3
+axes.axisbelow: True
+# Okabe-Ito colourblind-safe palette (black first)
+axes.prop_cycle: cycler('color', ['000000', '0072B2', 'D55E00', '009E73', 'E69F00', '56B4E9', 'CC79A7', 'F0E442'])
+
+# Ticks
+xtick.direction: out
+ytick.direction: out
+xtick.major.size: 3
+ytick.major.size: 3
+xtick.minor.size: 1.5
+ytick.minor.size: 1.5
+xtick.major.width: 0.6
+ytick.major.width: 0.6
+xtick.minor.width: 0.4
+ytick.minor.width: 0.4
+
+# Legend
+legend.frameon: False
+legend.handlelength: 1.5
+
+# Images
+image.cmap: viridis
+
+# Figure and saving
+figure.dpi: 150
+figure.constrained_layout.use: True
+savefig.dpi: 600
+savefig.format: pdf
+savefig.transparent: False

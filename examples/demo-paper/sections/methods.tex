@@ -1,0 +1,23 @@
+\section{Methods}
+\label{sec:methods}
+
+\subsection{Cell and operation}
+\label{sec:methods-cell}
+
+The fuel electrode investigated in this work was part of a solid oxide cell\todo{Cell type and supplier. Electrode composition, thickness and sintering conditions.}.
+The cell was operated for \qty{1000}{h}\todo{Temperature, gas composition, current density and operation mode (electrolysis or fuel cell).}.
+The electrode was analyzed in two states, before operation and after \qty{1000}{h} of operation\todo{Same cell or two nominally identical cells? State of the sample before operation (as-sintered or reduced, and how).}.
+
+\subsection{X-ray nanotomography}
+\label{sec:methods-imaging}
+
+The samples for imaging were extracted from the fuel electrode using the lift-out procedure\todo{Lift-out instrument (focused ion beam?) and reference for the procedure. Sample shape and size, position in the cell. Same location imaged in both states?}.
+The tomographic measurements were performed\todo{Instrument or beamline, imaging modality, photon energy.} with the acquisition parameters given below\todo{Number of projections, angular range, exposure time, field of view.}.
+The volumes were reconstructed with a voxel size of \qty{25}{nm}\todo{Reconstruction algorithm and software with version. Spatial resolution and how it was estimated.}.
+
+\subsection{Segmentation and data analysis}
+\label{sec:methods-analysis}
+
+The reconstructed volumes were segmented into the nickel phase, the remaining solid phase and the pore phase\todo{Name the other solid phase(s). Filtering, segmentation method, software with version, estimate of the segmentation error.}.
+The nickel particle size was quantified on the segmented volumes, and the mean particle diameter was obtained for each state\todo{Method for the particle size distribution, definition of the mean diameter, size of the analyzed volume.}.
+The mean particle diameters before and after operation were compared with the coarsening law of \cref{eq:coarsening}\todo{How $n$ and $k$ were obtained (fitted, or $n$ fixed from the literature).}.

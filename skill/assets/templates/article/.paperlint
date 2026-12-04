@@ -1,0 +1,14 @@
+# .paperlint - lint settings for this paper (read by scripts/check_paper.py).
+#
+#   <rule-id>          disable a rule for this paper
+#   allow: <phrase>    let a phrase pass every phrase rule (e.g. a field term)
+#   enable: <rule-id>  switch on an optional rule (personal style rules, off by default)
+#
+# List all rules:  python3 <skill-dir>/scripts/check_paper.py --list-rules
+# Fill this in from your style profile (references/author-style.md) once it is built.
+# Text after "#" is a comment.
+
+# Examples (remove the leading "#" to use):
+# figure-narration          # if your results paragraphs are figure-led ("Fig. 2 shows ...")
+# allow: state-of-the-art   # if it is a technical term in your field
+# enable: colon-in-prose    # if you never use colons in running prose

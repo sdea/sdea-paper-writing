@@ -1,0 +1,47 @@
+# paper.yaml - state of this paper. Read at the start of every session; update on every decision.
+
+venue:
+  journal: ""            # target journal
+  article_type: ""       # e.g. full article
+  venue_file: "journal-generic"   # file in the skill's references/venues/
+  abstract_words: 250
+audience: ""             # who reads this journal; what they already know
+
+autonomy: standard       # guided | standard | fast
+
+contribution: ""         # the paper in one sentence, approved by the author
+
+claims:                  # only approved claims may appear in the paper
+  # - id: C1
+  #   statement: ""
+  #   evidence: ""       # figure / table / number
+  #   scope: ""          # conditions under which it was shown
+  #   status: approved   # proposed | approved | dropped
+
+figures:
+  # - id: fig1
+  #   message: ""        # the one thing this figure shows
+  #   supports: [C1]
+  #   source: "figures/fig1_overview.svg"
+  #   status: planned    # planned | draft | final
+
+outline:                 # one line per paragraph, per section
+  introduction: []
+  methods: []
+  results: []
+  discussion: []
+  conclusion: []
+
+terminology:             # one term per concept
+  # - term: ""
+  #   meaning: ""
+  #   avoid: []          # synonyms not to use
+
+colors:                  # one colour per sample / method / condition, used in every figure
+  # sample_A: "#0072B2"
+
+todos: []                # open gaps: missing facts, unverified citations
+
+decisions: []            # dated notes on choices made, so they are not reopened
+
+referee_notes: []        # review points and the author's answers

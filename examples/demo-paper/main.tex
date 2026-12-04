@@ -1,0 +1,45 @@
+% main.tex - generic journal article skeleton.
+% If the journal supplies a class, replace \documentclass and drop packages the class provides.
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[margin=25mm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{siunitx}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorinlistoftodos,textsize=footnotesize]{todonotes}
+\usepackage[hidelinks]{hyperref}
+\usepackage[capitalise]{cleveref}   % load after hyperref
+
+\graphicspath{{figures/}}
+
+\input{macros}
+\input{results}
+
+\title{Title: the finding or the object of study}
+\author{First Author\textsuperscript{1}, Second Author\textsuperscript{1,2} \\[4pt]
+  \small \textsuperscript{1}Affiliation one \quad \textsuperscript{2}Affiliation two}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\input{sections/abstract}
+\end{abstract}
+
+\input{sections/introduction}
+\input{sections/methods}
+\input{sections/results}
+\input{sections/discussion}
+\input{sections/conclusion}
+\input{sections/backmatter}
+
+\bibliographystyle{unsrtnat}
+\bibliography{refs}
+
+\end{document}

@@ -1,0 +1,18 @@
+# .paperlint matching the example author's profile (author-style.md in this folder).
+# Copy to a paper folder as ".paperlint" only if you adopt these preferences.
+
+figure-narration            # results paragraphs are figure-led ("Fig. 2 shows ...")
+
+enable: colon-in-prose      # learned rule 2026-11-13: no colons in running prose
+enable: and-joins-statements   # learned rule 2026-11-13: "and" only between list items
+enable: unconnected-sentence   # learned rule 2026-11-13: every sentence linked to the previous one
+
+allow: state-of-the-art     # field term for materials and cells
+allow: in order to
+allow: crucial              # at most once, in the motivation sentence
+# causal participle clauses (the lint cannot tell these from commentary clauses)
+allow: , leading
+allow: , resulting
+allow: , making
+allow: , allowing
+allow: , thereby
